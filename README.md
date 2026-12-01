@@ -31,7 +31,7 @@
 ## 🏆 GitHub Achievement Gallery
 
 <div align="center">
-
+<a href="https://github.com/dooddyfire?tab=achievements&achievement=starstruck"><img src="https://github.githubassets.com/images/modules/profile/achievements/starstruck-default.png" width="92" alt="GitHub Badge: Starstruck" /></a>
 <a href="https://github.com/dooddyfire?tab=achievements&achievement=pull-shark"><img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="92" alt="GitHub Badge: Pull Shark" /></a>
 <a href="https://github.com/dooddyfire?tab=achievements&achievement=quickdraw"><img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="92" alt="GitHub Badge: Quickdraw" /></a>
 
